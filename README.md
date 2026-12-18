@@ -71,7 +71,7 @@ I continued improving and shipping updates to my portfolio, football standings a
 
 ## Get in touch
 
-I’m open to opportunities in TechOps, escalation engineering, software engineering, and teaching.
+I’m open to opportunities in TechOps engineering , Application support, escalation engineering, software engineering, and teaching.
 
 - [Portfolio](https://alwaynebailey.netlify.app/)
 - [GitHub](https://github.com/baileyalo)
