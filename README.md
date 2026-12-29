@@ -9,8 +9,7 @@ I build and maintain reliable full-stack products, with a focus on fintech and W
 </p>
 
 <p align="center">
-  <a href="https://alwaynebailey.netlify.app/">Portfolio</a> ·
-  <a href="https://github.com/baileyalo">GitHub</a>
+  <a href="https://alwaynebailey.netlify.app/">Portfolio</a>
 </p>
 
 ## Selected work
@@ -54,9 +53,9 @@ A responsive Next.js and TypeScript portfolio highlighting my experience, skills
 
 ## Education
 
-- **Graduate Diploma (Honors), Blockchain Development** — George Brown College (2021)
-- **Graduate Diploma (Honors), Network Engineering** — IBT College (2019)
-- **Bachelor of Education, Business Administration and Computer Science** — University of Technology, Jamaica (2016)
+- **Graduate Diploma (Honors), Blockchain Development** — George Brown College 
+- **Graduate Diploma (Honors), Network Engineering** — IBT College 
+- **Bachelor of Education, Business Administration and Computer Science** — University of Technology, Jamaica
 
 ## Skills
 
@@ -74,4 +73,3 @@ I continued improving and shipping updates to my portfolio, football standings a
 I’m open to opportunities in TechOps engineering , Application support, escalation engineering, software engineering, and teaching.
 
 - [Portfolio](https://alwaynebailey.netlify.app/)
-- [GitHub](https://github.com/baileyalo)
