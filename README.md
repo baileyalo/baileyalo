@@ -64,12 +64,9 @@ A responsive Next.js and TypeScript portfolio highlighting my experience, skills
 **Web3:** Solidity, Solana, Ethereum, Hardhat, IPFS, MetaMask, Phantom  
 **Operations and support:** API troubleshooting, client onboarding, incident response, Salesforce, Zendesk, Jira
 
-## In the last year
-
-I continued improving and shipping updates to my portfolio, football standings app, and Fans Space dApp. See the [2026 project showcase](https://github.com/baileyalo/026-showcase) for project links and highlights.
 
 ## Get in touch
 
-I’m open to opportunities in TechOps engineering , Application support, escalation engineering, software engineering, and teaching.
+I’m open to opportunities in TechOps engineering , Application support enginerring , escalation engineering, software engineering, and teaching (Computer Studies - senior division).
 
 - [Portfolio](https://alwaynebailey.netlify.app/)
